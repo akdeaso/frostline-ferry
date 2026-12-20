@@ -1,3 +1,6 @@
+// Frostline Ferry entrypoint: hands in the polar delivery game under game/
+// (180 contracts, one tank shared by engine and de-ice heater) with its
+// four screenshots, exactly as the kit's dossier builder expects.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
